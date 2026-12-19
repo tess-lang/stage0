@@ -1,3 +1,3 @@
-upstream_rev=d5811e1decb434492017e143ad40d40e3a85cd25
-upstream_short=d5811e1
-mode=release-safe
+upstream_rev=0e949c043ec53d136af56967a4df9d7e4f5ecd28
+upstream_short=0e949c0
+mode=release-fast
