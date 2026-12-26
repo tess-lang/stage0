@@ -2,7 +2,7 @@
 
 Portable, single-file C11 bootstrap seed for the self-hosted **Tess** compiler.
 
-Generated from upstream Tess commit `148adb0` via `tess build publish-stage0`.
+Generated from upstream Tess commit `ade9ed5` via `tess build publish-stage0`.
 
 ## Building Stage 0 (`tess0`)
 
